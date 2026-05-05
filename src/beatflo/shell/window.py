@@ -63,8 +63,8 @@ class ShellWindow(QMainWindow):
             "padding: 6px; color: #dddddd; background: #222222; font-size: 14px;"
         )
 
-        left_layout.addWidget(self._video, stretch=4)
-        left_layout.addWidget(self._timeline, stretch=1)
+        left_layout.addWidget(self._video, stretch=3)
+        left_layout.addWidget(self._timeline, stretch=2)
         left_layout.addWidget(self._time_label)
         self._splitter.addWidget(left)
         self._splitter.addWidget(lens.right_panel())
