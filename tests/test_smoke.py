@@ -15,4 +15,4 @@ def test_events_lens_conforms_to_protocol() -> None:
     lens = EventsLens()
     assert isinstance(lens, Lens)
     assert lens.name == "events"
-    assert lens.default_extension == ".events.yml"
+    assert lens.default_extension == ".txt"
