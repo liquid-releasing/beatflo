@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "beatflo"
+version = "0.0.1"
+description = "The lqr forge editor — a multi-lens precision-timeline tool sharing one shell. Lenses: events, chapters, segments."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+    { name = "Liquid Releasing", email = "lqr@liquidreleasing.com" },
+]
+keywords = ["funscript", "video-editor", "haptics", "pyside6", "timeline"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video :: Display",
+    "Topic :: Software Development :: User Interfaces",
+]
+dependencies = [
+    "PySide6>=6.5.0",
+    "python-mpv>=1.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-qt>=4.4", "ruff>=0.4"]
+
+[project.urls]
+Homepage = "https://github.com/liquid-releasing/beatflo"
+Repository = "https://github.com/liquid-releasing/beatflo"
+Issues = "https://github.com/liquid-releasing/beatflo/issues"
+
+[project.scripts]
+beatflo = "beatflo.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/beatflo"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
